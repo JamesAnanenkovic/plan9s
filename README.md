@@ -1,6 +1,6 @@
 # plan8s (0.0.1)
 
-Basit ve okunabilir bir programlama dili denemesi. Kaynak kodu (`.p9`) okuyup C koduna derler ve çalıştırır.
+Basit ve okunabilir bir programlama dili denemesi. Kaynak kodu (`.p8`) okuyup C koduna derler ve çalıştırır.
 
 ## Derleme
 
@@ -11,7 +11,7 @@ make
 ## Kullanım
 
 ```sh
-./plan8s examples/hello.p9
+./plan8s examples/hello.p8
 ```
 
 ## Dil Örneği

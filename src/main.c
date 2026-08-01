@@ -36,7 +36,7 @@ void write_file(const char* path, const char* content) {
 
 int main(int argc, char* argv[]) {
     if (argc < 2) {
-        printf("Kullanim: plan8s <dosya.p9>\n");
+        printf("Kullanim: plan8s <dosya.p8>\n");
         return 1;
     }
 

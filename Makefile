@@ -12,6 +12,6 @@ clean:
 	rm -f $(OUT)
 
 test: $(OUT)
-	./$(OUT) examples/hello.p9
+	./$(OUT) examples/hello.p8
 
 .PHONY: all clean test
