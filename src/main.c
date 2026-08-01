@@ -36,7 +36,7 @@ void write_file(const char* path, const char* content) {
 
 int main(int argc, char* argv[]) {
     if (argc < 2) {
-        printf("Kullanim: planus <dosya.p9>\n");
+        printf("Kullanim: plan8s <dosya.p9>\n");
         return 1;
     }
 
@@ -47,7 +47,7 @@ int main(int argc, char* argv[]) {
     ASTNode* program = parser_parse(parser);
 
     char output_path[256];
-    snprintf(output_path, sizeof(output_path), "/tmp/planus_output.c");
+    snprintf(output_path, sizeof(output_path), "/tmp/plan8s_output.c");
 
     FILE* output = fopen(output_path, "w");
     if (!output) {
@@ -60,7 +60,7 @@ int main(int argc, char* argv[]) {
     fclose(output);
 
     char compile_cmd[512];
-    snprintf(compile_cmd, sizeof(compile_cmd), "gcc -o /tmp/planus_program %s", output_path);
+    snprintf(compile_cmd, sizeof(compile_cmd), "gcc -o /tmp/plan8s_program %s", output_path);
     int result = system(compile_cmd);
 
     if (result != 0) {
@@ -69,7 +69,7 @@ int main(int argc, char* argv[]) {
     }
 
     printf("Basariyla derlendi! Calistiriliyor...\n\n");
-    system("/tmp/planus_program");
+    system("/tmp/plan8s_program");
 
     codegen_free(codegen);
     ast_node_free(program);

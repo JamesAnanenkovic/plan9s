@@ -1,4 +1,4 @@
-# Planus (0.0.1)
+# plan8s (0.0.1)
 
 Basit ve okunabilir bir programlama dili denemesi. Kaynak kodu (`.p9`) okuyup C koduna derler ve çalıştırır.
 
@@ -11,7 +11,7 @@ make
 ## Kullanım
 
 ```sh
-./planus examples/hello.p9
+./plan8s examples/hello.p9
 ```
 
 ## Dil Örneği
