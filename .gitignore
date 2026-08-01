@@ -1,0 +1,4 @@
+planus
+*.o
+/tmp/planus_output.c
+/tmp/planus_program
